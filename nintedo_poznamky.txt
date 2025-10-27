@@ -1,0 +1,72 @@
+pozor na jednu vec
+casto dostavam err 82
+problem muze byt v .sav files
+
+zkusim nabootovat sphalt bez save filu
+
+ok mozna je to tim ze funguje proste jen nektera hra a nektera ne protoze ten aspalt nejde zapnout ani kdyz jsem formatoval kartu a delal spoustu jinych veci ale ten batman zapnout jde neni to tim ze treba ten asphalt nejak neni podporovany?
+
+youtube tutorial rikal ze to muze byt tim ze nazev souboru obsahuje mezery, tim to ale nebylo
+
+
+stahnu nejaky uplne jiny loader
+ten bohuzel neumim nainstalovat takze musim kouknout na video
+https://youtu.be/PCtKQXIWbbM
+
+zjistil jsem ze vzdy potrebuji flashcard loader
+zkusil jsem 3 loader a ani jeden nefunguje
+
+jirka@MacBook-Pro-77 nintendo % ls
+IMG_8515.HEIC				RetroGameFan Multi Cart Update v7.06.7z
+R4 Real Time Save r4isdhc		Screenshot 2025-10-26 at 22.22.42.png
+R4 Real Time Save r4isdhc.zip		Smart Update R4 TWilight DMG Clan
+RTS R4 TWilight DMG Clan		Smart Update R4 TWilight DMG Clan.zip
+RTS R4 TWilight DMG Clan.zip		TWiLightMenu-Flashcard
+RetroGameFan Multi Cart Update v7.06	TWiLightMenu-Flashcard.7z
+jirka@MacBook-Pro-77 nintendo % 
+
+
+teoreticky to muze byt i tim ze jsem naformatoval jen cast sd karty
+ano jsem jen dement tim to bylo
+
+
+ok tak jediny SPRAVNY zpusob jak to cele udelat je udelat ten flashcards loader uvnitr jineho loaderu
+
+absolutne nevim jak me to melo napadnout ale existuje ted slozka FUNGUJE kde je presne obsah sd karty kde to funguje spravne
+
+
+je to tedy klasicky loader ktery popise nyni chat gpt
+
+
+aráda. Tady máš „návod pro budoucí já“ – přesně co jsme udělali, aby DS Lite s tvojí R4i (r4igold.cn, DSTT-klon) fungoval spolehlivě.
+
+R4 → YSMenu → TWiLight Menu++ (stabilní setup)
+	1.	Identifikace karty
+R4i Revolution for DS z r4igold.cn = DSTT klon. Proto používá YSMenu/TTMenu větev „DSTTi-Clone“.
+	2.	Čistý formát microSD
+– Naformátovat celý disk, ne jen svazek: FAT32 + MBR.
+– Ideálně 2–16 GB, kvalitní značka.
+	3.	Nahrát YSMenu (jen jako spouštěč)
+Z balíčku RetroGameFan v7.06 → větev „DSTTi-Clone YSMenu“. Do kořene karty:
+
+	•	složku TTMenu/
+	•	soubor TTMenu.dat
+	•	pro jistotu aliasy loaderu z téhož souboru do kořene:
+iLL.iL, R4.dat, TTMENU.DAT, MORNING.DAT, případně _DS_MENU.DAT
+	•	smazat TTMENU.SYS (po prvním bootu se vytvoří znovu)
+
+	4.	Nahrát TWiLight Menu++ (Flashcard build)
+Do kořene karty:
+
+	•	složku /_nds/
+	•	soubor BOOT.NDS
+A vytvořit složku na hry: roms/nds/ a dát tam .nds (např. BATMAN.nds).
+
+
+Dulezite bylo podle me to spravne naformatovani
+
+take byl dulezity ten napad ze se bootnou jakoby dva systemy po sobe
+
+
+
+
